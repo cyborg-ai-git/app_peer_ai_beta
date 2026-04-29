@@ -1,0 +1,10 @@
+*.assets*
+*.so
+*.onnx
+*.ort
+*.idea
+*.kiro
+*.vscode
+*.code
+scripts_release
+output
